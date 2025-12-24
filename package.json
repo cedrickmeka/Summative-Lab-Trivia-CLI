@@ -1,0 +1,16 @@
+{
+  "name": "cli-trivia-game",
+  "version": "1.0.0",
+  "description": "A command-line trivia game built with JavaScript",
+  "main": "trivia.js",
+  "scripts": {
+    "start": "node trivia.js",
+    "test": "node trivia.js"
+  },
+  "keywords": ["trivia", "cli", "game", "javascript"],
+  "author": "Student",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
